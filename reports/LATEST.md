@@ -1,41 +1,44 @@
-# NIFTY trade card: Wed 09 Dec 2026, 10:05 IST
+# NIFTY trade card: Thu 17 Dec 2026, 10:05 IST
 
 ## Data
 | Item | Value | Source |
 |---|---|---|
-| NIFTY spot | 25,957.85 | Yahoo |
-| India VIX | 14.60 | Yahoo |
-| Expiry | Tue 15 Dec 2026 (6.2 calendar days) | NSE |
+| NIFTY spot | 25,533.00 | Yahoo |
+| India VIX | 14.71 | Yahoo |
+| Expiry | Tue 22 Dec 2026 (5.2 calendar days) | NSE |
 | Option prices | LIVE | NSE live option chain |
-| ATM IV (this expiry) | 14.6% | chain |
-| 1-SD expected move | ±495 → 25,463 – 26,453 | |
+| ATM IV (this expiry) | 13.6% | chain |
+| 1-SD expected move | ±414 → 25,119 – 25,947 | |
 
 ## Regime
 * IV percentile (1y): **57**
-* Trend: **UP**  (20-DMA 25,623, 50-DMA 24,074)
-* 20-day realised vol 15.7% vs implied 14.6% → premium -1.1 vol pts
-* VIX calming (5-day high 16.10)
-* Today's opening gap: +0.01%
+* Trend: **RANGE**  (20-DMA 25,776, 50-DMA 24,442)
+* 20-day realised vol 16.2% vs implied 13.6% → premium -2.6 vol pts
+* VIX flat/mixed (5-day high 14.97)
+* Today's opening gap: -0.27%
 * Events up to expiry: none listed
-* OI walls (largest OI within 2 SD): CE 26000 (148,940) · PE 25800 (107,839)
+* OI walls (largest OI within 2 SD): CE 26000 (216,872) · PE 25500 (115,502)
 
 ## Verdict
 **NO TRADE today.**
-* BULL PUT SPREAD failed a gate (see ❌ below)
+* range-bound but VIX not calming: condor waits
+* IRON CONDOR failed a gate (see ❌ below)
 
-### BULL PUT SPREAD
+### IRON CONDOR
 | Leg | Strike | Price | Bid/Ask | IV | Delta | P(OTM) | P(touch) | OI |
 |---|---|---|---|---|---|---|---|---|
-| BUY (hedge, first) | 25600 PE | 59.45 | 59.35/59.55 | 14.5% | -0.21 | 78% | 45% | 51,581 |
-| SELL | 25700 PE | 81.28 | 81.15/81.40 | 14.2% | -0.27 | 72% | 57% | 90,734 |
-* ❌ credit/width PE 21.8/100 = 0.22 (need ≥ 0.25)
+| BUY (hedge, first) | 25100 PE | 29.93 | 29.85/30.00 | 13.9% | -0.14 | 86% | 29% | 82,747 |
+| SELL | 25200 PE | 45.72 | 45.65/45.80 | 13.8% | -0.19 | 80% | 41% | 102,540 |
+| BUY (hedge, first) | 26000 CE | 35.05 | 35.00/35.10 | 14.1% | +0.16 | 85% | 30% | 216,872 |
+| SELL | 25900 CE | 50.78 | 50.70/50.85 | 13.9% | +0.21 | 79% | 41% | 141,347 |
+* ❌ credit/width PE 15.8/100 = 0.16, CE 15.7/100 = 0.16 (need ≥ 0.25)
 * ✅ short delta ≤ 0.30
-* ✅ cost ₹111 = 7.8% of credit (net ≥ 4× cost)
+* ✅ cost ₹208 = 10.2% of credit (net ≥ 4× cost)
 * ✅ liquidity: OK
-* ✅ OI wall: short 25700PE is beyond the 25800 wall (107,839 OI)
+* ✅ OI wall: short 25200PE is beyond the 25500 wall (115,502 OI); short 25900CE is inside by 100 pts (tolerance 100) the 26000 wall (216,872 OI)
 * ✅ size: 1 lot(s) within 2% risk (₹10,000), cap 1
-* Credit 21.83 pts = ₹1,419/lot · max loss ₹5,140/lot · margin ~₹16,873/lot · net at 50% target ₹598/lot
-* Exits: **take profit** when spread ≤ 10.91 · **stop** when spread ≥ 65.48 (loss = 2× credit) · **time exit** Mon 14 Dec 15:00 IST
+* Credit 31.53 pts = ₹2,049/lot · max loss ₹4,559/lot · margin ~₹16,596/lot · net at 50% target ₹816/lot
+* Exits: **take profit** when spread ≤ 15.76 · **stop** when spread ≥ 94.58 (loss = 2× credit) · **time exit** Mon 21 Dec 15:00 IST
 
 <details><summary>Other structures (for reference only)</summary>
 
@@ -43,32 +46,30 @@
 ### BEAR CALL SPREAD
 | Leg | Strike | Price | Bid/Ask | IV | Delta | P(OTM) | P(touch) | OI |
 |---|---|---|---|---|---|---|---|---|
-| BUY (hedge, first) | 26400 CE | 56.35 | 56.30/56.40 | 14.5% | +0.21 | 80% | 39% | 54,993 |
-| SELL | 26300 CE | 81.08 | 81.00/81.15 | 14.7% | +0.27 | 74% | 51% | 102,177 |
-* ❌ credit/width CE 24.7/100 = 0.25 (need ≥ 0.25)
+| BUY (hedge, first) | 25950 CE | 42.22 | 42.15/42.30 | 14.0% | +0.18 | 82% | 35% | 60,101 |
+| SELL | 25850 CE | 61.45 | 61.35/61.55 | 13.8% | +0.25 | 76% | 47% | 78,296 |
+* ❌ credit/width CE 19.2/100 = 0.19 (need ≥ 0.25)
 * ✅ short delta ≤ 0.30
-* ✅ cost ₹111 = 6.9% of credit (net ≥ 4× cost)
+* ✅ cost ₹107 = 8.5% of credit (net ≥ 4× cost)
 * ✅ liquidity: OK
-* ✅ OI wall: short 26300CE is beyond the 26000 wall (148,940 OI)
+* ❌ OI wall: short 25850CE is inside by 150 pts (tolerance 100), too far inside the 26000 wall (216,872 OI)
 * ✅ size: 1 lot(s) within 2% risk (₹10,000), cap 1
-* Credit 24.73 pts = ₹1,607/lot · max loss ₹4,952/lot · margin ~₹16,873/lot · net at 50% target ₹693/lot
-* Exits: **take profit** when spread ≤ 12.36 · **stop** when spread ≥ 74.18 (loss = 2× credit) · **time exit** Mon 14 Dec 15:00 IST
+* Credit 19.23 pts = ₹1,250/lot · max loss ₹5,306/lot · margin ~₹16,596/lot · net at 50% target ₹518/lot
+* Exits: **take profit** when spread ≤ 9.61 · **stop** when spread ≥ 57.68 (loss = 2× credit) · **time exit** Mon 21 Dec 15:00 IST
 
-### IRON CONDOR
+### BULL PUT SPREAD
 | Leg | Strike | Price | Bid/Ask | IV | Delta | P(OTM) | P(touch) | OI |
 |---|---|---|---|---|---|---|---|---|
-| BUY (hedge, first) | 25500 PE | 42.67 | 42.60/42.75 | 14.7% | -0.16 | 83% | 34% | 99,679 |
-| SELL | 25600 PE | 59.45 | 59.35/59.55 | 14.5% | -0.21 | 78% | 45% | 51,581 |
-| BUY (hedge, first) | 26500 CE | 38.58 | 38.55/38.60 | 14.5% | +0.15 | 85% | 29% | 117,427 |
-| SELL | 26400 CE | 56.35 | 56.30/56.40 | 14.5% | +0.21 | 80% | 39% | 54,993 |
-* ❌ credit/width PE 16.8/100 = 0.17, CE 17.8/100 = 0.18 (need ≥ 0.25)
+| BUY (hedge, first) | 25200 PE | 45.72 | 45.65/45.80 | 13.8% | -0.19 | 80% | 41% | 102,540 |
+| SELL | 25300 PE | 67.72 | 67.60/67.85 | 13.6% | -0.27 | 73% | 56% | 58,448 |
+* ❌ credit/width PE 22.0/100 = 0.22 (need ≥ 0.25)
 * ✅ short delta ≤ 0.30
-* ✅ cost ₹212 = 9.5% of credit (net ≥ 4× cost)
+* ✅ cost ₹108 = 7.6% of credit (net ≥ 4× cost)
 * ✅ liquidity: OK
-* ✅ OI wall: short 25600PE is beyond the 25800 wall (107,839 OI); short 26400CE is beyond the 26000 wall (148,940 OI)
+* ✅ OI wall: short 25300PE is beyond the 25500 wall (115,502 OI)
 * ✅ size: 1 lot(s) within 2% risk (₹10,000), cap 1
-* Credit 34.55 pts = ₹2,246/lot · max loss ₹4,365/lot · margin ~₹16,873/lot · net at 50% target ₹911/lot
-* Exits: **take profit** when spread ≤ 17.27 · **stop** when spread ≥ 103.65 (loss = 2× credit) · **time exit** Mon 14 Dec 15:00 IST
+* Credit 22.00 pts = ₹1,430/lot · max loss ₹5,127/lot · margin ~₹16,596/lot · net at 50% target ₹607/lot
+* Exits: **take profit** when spread ≤ 11.00 · **stop** when spread ≥ 66.00 (loss = 2× credit) · **time exit** Mon 21 Dec 15:00 IST
 
 </details>
 
